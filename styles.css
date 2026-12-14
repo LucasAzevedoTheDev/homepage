@@ -171,15 +171,18 @@ h2 {
 }
 
 .about {
-  display: grid;
-  gap: 1rem;
-  justify-items: center;
   max-width: 36rem;
   margin-top: 2.5rem;
 }
 
-.about p {
-  justify-self: start;
+.about h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.about .social {
+  justify-content: center;
+  margin-top: 1rem;
 }
 
 /* Projetos */
@@ -293,11 +296,12 @@ h2 {
 
   .intro {
     position: relative;
-    display: block;
+    display: flow-root;
   }
 
   .portrait {
     position: absolute;
+    z-index: 1;
     top: 0;
     left: 0;
   }
@@ -317,13 +321,11 @@ h2 {
   .about {
     display: flow-root;
     max-width: none;
-    margin: 0 0 0 var(--card-left);
+    margin: var(--card-top) 0 0 var(--card-left);
     padding: var(--card-padding);
     background: var(--surface);
     box-shadow: var(--shadow);
     font-size: clamp(1.125rem, 0.8rem + 0.9vw, 1.375rem);
-    translate: 0 var(--card-top);
-    margin-bottom: var(--card-top);
   }
 
   /* Reserva o espaço da ilustração para o texto contornar. */
@@ -335,7 +337,7 @@ h2 {
   }
 
   .about h2 {
-    margin-bottom: 1rem;
+    text-align: left;
   }
 
   .about .social {
@@ -368,7 +370,7 @@ h2 {
   }
 
   .contact-image {
-    aspect-ratio: 5 / 7;
+    aspect-ratio: 3 / 4;
     object-fit: cover;
   }
 }
@@ -410,7 +412,6 @@ h2 {
     margin: 0;
     padding: 3rem;
     font-size: clamp(1.25rem, 1.6vw, 1.5rem);
-    translate: none;
   }
 
   .about::before {
