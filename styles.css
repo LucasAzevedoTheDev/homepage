@@ -206,6 +206,7 @@ h2 {
 }
 
 .project {
+  position: relative;
   background: var(--surface);
   box-shadow: var(--shadow);
   transition:
@@ -249,6 +250,19 @@ h2 {
 .project h3 {
   font-size: 1.125rem;
   font-weight: 500;
+}
+
+/* Estica o link do preview: clicar em qualquer ponto do card abre o projeto. */
+.demo-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+/* O link do GitHub fica por cima para continuar clicável. */
+.code-link {
+  position: relative;
+  z-index: 1;
 }
 
 .project p {
